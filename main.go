@@ -43,7 +43,7 @@ func main() {
 			lookupNameServers(in)
 		case "4":
 			lookupMX(in)
-		case "0", "exit", "Exit", "EXIT":
+		case "0":
 			fmt.Println("Exiting...")
 			return
 		default:
