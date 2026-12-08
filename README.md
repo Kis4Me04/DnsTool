@@ -1,3 +1,5 @@
+<img width="812" height="613" alt="Screenshot_20261208-165854" src="https://github.com/user-attachments/assets/9a8e72f5-338e-4cba-9777-30d9ea3f6220" />
+
 **A simple interactive CLI utility written in Go.**
 
 ## ✨ Features
